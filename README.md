@@ -1,30 +1,22 @@
 # Yadukrishna PB — portfolio
 
-Personal portfolio site. A single static `index.html`: no build step, no dependencies besides Google Fonts.
+Static GitHub Pages portfolio focused on AI support systems, voice agents, and real-time infrastructure. Content updated from the supplied latest resume in December 2026.
 
-## Projects featured
+- `index.html`: semantic content, case studies, experience, projects, skills, and contact.
+- `style.css`: responsive dark/green editorial design and light project section.
+- `script.js`: email-copy feedback and current copyright year. All portfolio content remains readable without JavaScript.
+- `assets/Yadukrishna-PB-Resume.pdf`: downloadable supplied resume.
 
-- [verified-tool](https://github.com/yadukpb/verified-tool) — stops AI agents re-running side effects after a lost response or crash
-- Adaptive maths tutor — Bayesian Knowledge Tracing + prerequisite graph tutor for Class 3 maths
-- Job portal and resume toolkit — job portal, ATS checker, listings tracker, LaTeX resume builder
-- Dyslexia detection & adaptive learning — 1st prize, Make-A-Ton 7.0 (handwriting-based detection + adaptive content, built with a team)
-- [Digital outpass system](https://github.com/yadukpb/college-outpass) — 1st prize, Velohack 1.0
-- [Judge-Aware Eval Gate](https://github.com/yadukpb/judge-aware-eval-gate) — CI gate for LLM-agent evals using Dawid-Skene EM judge-reliability modeling + Sidak alpha-spending
-- [ADHD screener & daily coach](https://github.com/yadukpb/adhd-screener) — research-based screening plus an AI coach, planner, focus timer and habit tracking
+## Preview
 
-Keep this list in sync with the `#projects` section in `index.html` when either changes.
+Run `python3 -m http.server 8000` in this directory and open http://localhost:8000.
 
-## Run locally
+## Publish
 
-Open `index.html` in a browser, or serve the folder:
+Push `main` to `origin`. The existing GitHub Pages configuration publishes the repository root to https://yadukpb.github.io/. No build or package installation is required. Google Fonts is optional; local fallback fonts are provided.
 
-```sh
-python3 -m http.server 8000
-```
+Existing section anchors are preserved: `#work`, `#projects`, `#skills`, `#about`, and `#contact`.
 
-## Publish on GitHub Pages
+## Featured projects
 
-1. Push this repo to GitHub. Naming it `yadukpb.github.io` serves the site at https://yadukpb.github.io.
-2. In the repo, go to **Settings → Pages**, set **Source** to *Deploy from a branch*, and pick `main` / `/ (root)`.
-
-Works the same on Netlify or Cloudflare Pages: point them at the repo with no build command and `/` as the output directory.
+verified-tool, potato-agent, Judge-Aware Eval Gate, Adaptive maths tutor, Job portal & resume toolkit, Dyslexia detection & adaptive learning, Digital outpass system, and ADHD screener & daily coach.
